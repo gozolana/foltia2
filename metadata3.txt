@@ -1,0 +1,15 @@
+;FFMETADATA1
+major_brand=mp42
+minor_version=512
+compatible_brands=mp42iso2avc1mp41
+encoder=Lavf59.27.100
+[CHAPTER]
+TIMEBASE=1/1000
+START=0
+END=80013
+title=OP
+[CHAPTER]
+TIMEBASE=1/1000
+START=80013
+END=96000
+title=Credits

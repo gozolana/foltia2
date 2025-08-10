@@ -1,0 +1,18 @@
+;FFMETADATA1
+major_brand=isom
+minor_version=512
+compatible_brands=isomiso2avc1mp41
+title=06 06 テスト回 OP のみ
+album=機動戦士ガンダムW
+episode_id=06
+encoder=Lavf59.27.100
+[CHAPTER]
+TIMEBASE=1/1000
+START=0
+END=80013
+title=OP
+[CHAPTER]
+TIMEBASE=1/1000
+START=80013
+END=96000
+title=Credits

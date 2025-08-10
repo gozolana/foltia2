@@ -1,0 +1,1 @@
+ffmpeg -v quiet -y -i /data/mkv/750-6-20250221-1930-211.mkv -f ffmetadata /app/metadata.txt

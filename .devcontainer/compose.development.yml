@@ -1,0 +1,8 @@
+services:
+  app:
+    build:
+      target: development
+    volumes:
+      - .:/app
+    ports:
+      - '24678:24678'

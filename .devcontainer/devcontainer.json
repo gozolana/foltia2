@@ -1,0 +1,13 @@
+{
+  "dockerComposeFile": ["../compose.yml", "./compose.development.yml"],
+  "service": "app",
+  "workspaceFolder": "/app",
+  "containerUser": "node",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+          "vue.volar"
+      ]      
+    }
+  }
+}

@@ -1,0 +1,1 @@
+ ffmpeg -v quiet -stats -y -c:v mpeg2_cuvid -deint 2 -drop_second_field 1 -i /data/mkv/750-6-20250221-1930-211.mkv -i metadata.txt -map_metadata 1 -vf 'fps=30000/1001,scale=1280:720' -async 1 -aspect 16:9 -c:v h264_nvenc -profile:v high -g 150 -b:v 0 -cq 30 -c:a aac -ac 2 -b:a 128k -brand mp42 /app/tmp.mp4
